@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-27T21:05:39+08:00",
-  "checkedAt": "2026-12-27T21:05:39+08:00",
-  "coverage": "中国大陆未来 120 天 ACGN 漫展；B站会员购官方列表 + 次元黄页高频轻量扫描（本轮 4 页、36 条），嘉宾仅展示平台结构化名单或主办方官宣",
+  "updatedAt": "2026-12-28T02:50:53+08:00",
+  "checkedAt": "2026-12-28T02:50:53+08:00",
+  "coverage": "中国大陆未来 120 天 ACGN 漫展；B站会员购官方列表 + 次元黄页高频轻量扫描（本轮 4 页、10 条），嘉宾仅展示平台结构化名单或主办方官宣",
   "policy": "广覆盖发现不等于嘉宾确认；票务事实优先 B站会员购和大麦，嘉宾名单仅采用 B站结构化详情或主办方官宣，抓取失败保留上一版并公开来源健康度。",
   "sources": [
     {
@@ -76,892 +76,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-10-10T20:26:11+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
-    },
-    {
-      "id": "yunmanzhan-13752",
-      "name": "2026星图游戏嘉年华",
-      "type": "动漫游戏展",
-      "province": "上海",
-      "city": "上海",
-      "venue": "西岸国际会展中心",
-      "startDate": "2026-12-18",
-      "endDate": "2026-12-20",
-      "price": "¥98元 起",
-      "ticketStatus": "待票务复核",
-      "guestStatus": "pending",
-      "summary": "由全国漫展黄页发现，票务与嘉宾仍需到 B站会员购、大麦或主办方官宣复核。",
-      "guests": [],
-      "ticketSources": [
-        {
-          "platform": "次元黄页",
-          "url": "https://www.yunmanzhan.com/index.php?search=2026%E6%98%9F%E5%9B%BE%E6%B8%B8%E6%88%8F%E5%98%89%E5%B9%B4%E5%8D%8E",
-          "label": "查看发现记录",
-          "primary": false
-        }
-      ],
-      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
-      "sourceIds": [
-        "yunmanzhan"
-      ],
-      "externalIds": {
-        "yunmanzhan": "13752"
-      },
-      "fieldSources": {
-        "discovery": "yunmanzhan",
-        "schedule": "yunmanzhan",
-        "venue": "yunmanzhan",
-        "price": "yunmanzhan"
-      },
-      "verificationLevel": "discovery-only",
-      "firstSeenAt": "2026-12-06T21:22:51+08:00",
-      "lastSeenAt": "2026-12-20T20:04:01+08:00"
-    },
-    {
-      "id": "yunmanzhan-13254",
-      "name": "第三届ACG次元幻想动漫嘉年华",
-      "type": "综合漫展",
-      "province": "北京",
-      "city": "北京",
-      "venue": "北投购物公园",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-20",
-      "price": "¥38元 起",
-      "ticketStatus": "待票务复核",
-      "guestStatus": "pending",
-      "summary": "由全国漫展黄页发现，票务与嘉宾仍需到 B站会员购、大麦或主办方官宣复核。",
-      "guests": [],
-      "ticketSources": [
-        {
-          "platform": "次元黄页",
-          "url": "https://www.yunmanzhan.com/index.php?search=%E7%AC%AC%E4%B8%89%E5%B1%8AACG%E6%AC%A1%E5%85%83%E5%B9%BB%E6%83%B3%E5%8A%A8%E6%BC%AB%E5%98%89%E5%B9%B4%E5%8D%8E",
-          "label": "查看发现记录",
-          "primary": false
-        }
-      ],
-      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
-      "sourceIds": [
-        "yunmanzhan"
-      ],
-      "externalIds": {
-        "yunmanzhan": "13254"
-      },
-      "fieldSources": {
-        "discovery": "yunmanzhan",
-        "schedule": "yunmanzhan",
-        "venue": "yunmanzhan",
-        "price": "yunmanzhan"
-      },
-      "verificationLevel": "discovery-only",
-      "firstSeenAt": "2026-11-22T01:26:47+08:00",
-      "lastSeenAt": "2026-12-20T20:04:01+08:00"
-    },
-    {
-      "id": "bilibili-1008252",
-      "name": "MD次元聚会",
-      "type": "漫展",
-      "province": "四川",
-      "city": "成都",
-      "venue": "天府国际动漫城",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-20",
-      "price": "¥88 起",
-      "ticketStatus": "预售中",
-      "guestStatus": "announced",
-      "summary": "漫展；活动、票务与场馆来自 B站会员购公开列表。",
-      "guests": [
-        {
-          "name": "魔王大人Maou",
-          "role": "Coser"
-        },
-        {
-          "name": "七蛇",
-          "role": "Coser"
-        },
-        {
-          "name": "孟程程",
-          "role": "Coser"
-        },
-        {
-          "name": "阿抽崽",
-          "role": "参展嘉宾"
-        },
-        {
-          "name": "小奶童BabeDoll",
-          "role": "参展嘉宾"
-        },
-        {
-          "name": "小古kiddo",
-          "role": "作者"
-        },
-        {
-          "name": "摇光_yzy",
-          "role": "Coser"
-        },
-        {
-          "name": "虾滑yummy",
-          "role": "Coser"
-        },
-        {
-          "name": "奇迹绵绵",
-          "role": "Coser"
-        },
-        {
-          "name": "黑崎一乔",
-          "role": "Coser"
-        },
-        {
-          "name": "元气根仔",
-          "role": "Coser"
-        },
-        {
-          "name": "卡比酱Ww",
-          "role": "参展嘉宾"
-        },
-        {
-          "name": "超级肥宅柚总",
-          "role": "Coser"
-        },
-        {
-          "name": "湮湮",
-          "role": "Coser"
-        },
-        {
-          "name": "小耳斯斯",
-          "role": "Coser"
-        }
-      ],
-      "ticketSources": [
-        {
-          "platform": "B站会员购",
-          "url": "https://show.bilibili.com/platform/detail.html?id=1008252",
-          "label": "查看官方票务与嘉宾",
-          "primary": true
-        },
-        {
-          "platform": "次元黄页",
-          "url": "https://www.yunmanzhan.com/index.php?search=MD%E6%AC%A1%E5%85%83%E8%81%9A%E4%BC%9A",
-          "label": "查看发现记录",
-          "primary": false
-        }
-      ],
-      "verification": "活动与实名嘉宾条目来自 B站会员购公开详情接口；多日活动如未标注逐日出席，日期仍以主办方现场官宣为准。",
-      "sourceIds": [
-        "bilibili-membership",
-        "yunmanzhan"
-      ],
-      "externalIds": {
-        "bilibili": "1008252",
-        "yunmanzhan": "13762"
-      },
-      "fieldSources": {
-        "schedule": "yunmanzhan",
-        "venue": "yunmanzhan",
-        "price": "yunmanzhan",
-        "ticketStatus": "bilibili-membership",
-        "guests": "bilibili-membership",
-        "discovery": "yunmanzhan"
-      },
-      "verificationLevel": "guest-verified",
-      "firstSeenAt": "2026-12-05T10:39:31+08:00",
-      "lastSeenAt": "2026-12-20T20:04:01+08:00",
-      "guestUpdatedAt": "2026-12-11"
-    },
-    {
-      "id": "yunmanzhan-13943",
-      "name": "DCC次元创作嘉年华",
-      "type": "综合漫展",
-      "province": "浙江",
-      "city": "杭州",
-      "venue": "Tcar汽车文化主题公园",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-20",
-      "price": "¥65元 起",
-      "ticketStatus": "待票务复核",
-      "guestStatus": "pending",
-      "summary": "由全国漫展黄页发现，票务与嘉宾仍需到 B站会员购、大麦或主办方官宣复核。",
-      "guests": [],
-      "ticketSources": [
-        {
-          "platform": "次元黄页",
-          "url": "https://www.yunmanzhan.com/index.php?search=DCC%E6%AC%A1%E5%85%83%E5%88%9B%E4%BD%9C%E5%98%89%E5%B9%B4%E5%8D%8E",
-          "label": "查看发现记录",
-          "primary": false
-        }
-      ],
-      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
-      "sourceIds": [
-        "yunmanzhan"
-      ],
-      "externalIds": {
-        "yunmanzhan": "13943"
-      },
-      "fieldSources": {
-        "discovery": "yunmanzhan",
-        "schedule": "yunmanzhan",
-        "venue": "yunmanzhan",
-        "price": "yunmanzhan"
-      },
-      "verificationLevel": "discovery-only",
-      "firstSeenAt": "2026-12-16T10:14:40+08:00",
-      "lastSeenAt": "2026-12-20T20:04:01+08:00"
-    },
-    {
-      "id": "bilibili-1007343",
-      "name": "XJ米家同人only",
-      "type": "ONLY同人展",
-      "province": "江苏",
-      "city": "南京",
-      "venue": "环亚凯瑟琳广场",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-20",
-      "price": "¥68 起",
-      "ticketStatus": "预售中",
-      "guestStatus": "announced",
-      "summary": "Only同人展；活动、票务与场馆来自 B站会员购公开列表。",
-      "guests": [
-        {
-          "name": "苏离iki",
-          "role": "参展嘉宾"
-        },
-        {
-          "name": "鱿鱼咕咕",
-          "role": "Coser"
-        },
-        {
-          "name": "苏叶",
-          "role": "参展嘉宾"
-        }
-      ],
-      "ticketSources": [
-        {
-          "platform": "B站会员购",
-          "url": "https://show.bilibili.com/platform/detail.html?id=1007343",
-          "label": "查看官方票务与嘉宾",
-          "primary": true
-        },
-        {
-          "platform": "次元黄页",
-          "url": "https://www.yunmanzhan.com/index.php?search=XJ%E7%B1%B3%E5%AE%B6%E5%90%8C%E4%BA%BAonly",
-          "label": "查看发现记录",
-          "primary": false
-        }
-      ],
-      "verification": "活动与实名嘉宾条目来自 B站会员购公开详情接口；多日活动如未标注逐日出席，日期仍以主办方现场官宣为准。",
-      "sourceIds": [
-        "bilibili-membership",
-        "yunmanzhan"
-      ],
-      "externalIds": {
-        "bilibili": "1007343",
-        "yunmanzhan": "13381"
-      },
-      "fieldSources": {
-        "schedule": "yunmanzhan",
-        "venue": "yunmanzhan",
-        "price": "yunmanzhan",
-        "ticketStatus": "bilibili-membership",
-        "guests": "bilibili-membership",
-        "discovery": "yunmanzhan"
-      },
-      "verificationLevel": "guest-verified",
-      "firstSeenAt": "2026-11-04T05:44:18+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
-    },
-    {
-      "id": "yunmanzhan-13255",
-      "name": "AXG元梦嘉年华【12.19-20】",
-      "type": "综合漫展",
-      "province": "上海",
-      "city": "上海",
-      "venue": "三加一展厅",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-20",
-      "price": "¥98元 起",
-      "ticketStatus": "待票务复核",
-      "guestStatus": "pending",
-      "summary": "由全国漫展黄页发现，票务与嘉宾仍需到 B站会员购、大麦或主办方官宣复核。",
-      "guests": [],
-      "ticketSources": [
-        {
-          "platform": "次元黄页",
-          "url": "https://www.yunmanzhan.com/index.php?search=AXG%E5%85%83%E6%A2%A6%E5%98%89%E5%B9%B4%E5%8D%8E%E3%80%9012.19-20%E3%80%91",
-          "label": "查看发现记录",
-          "primary": false
-        }
-      ],
-      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
-      "sourceIds": [
-        "yunmanzhan"
-      ],
-      "externalIds": {
-        "yunmanzhan": "13255"
-      },
-      "fieldSources": {
-        "discovery": "yunmanzhan",
-        "schedule": "yunmanzhan",
-        "venue": "yunmanzhan",
-        "price": "yunmanzhan"
-      },
-      "verificationLevel": "discovery-only",
-      "firstSeenAt": "2026-11-22T01:26:47+08:00",
-      "lastSeenAt": "2026-12-20T20:04:01+08:00"
-    },
-    {
-      "id": "yunmanzhan-13496",
-      "name": "【群星归航】明日方舟×终末地 同人ONLY展",
-      "type": "IP ONLY",
-      "province": "河南",
-      "city": "郑州",
-      "venue": "大上海城店",
-      "startDate": "2026-12-19",
-      "endDate": "2026-12-20",
-      "price": "¥50元 起",
-      "ticketStatus": "待票务复核",
-      "guestStatus": "pending",
-      "summary": "由全国漫展黄页发现，票务与嘉宾仍需到 B站会员购、大麦或主办方官宣复核。",
-      "guests": [],
-      "ticketSources": [
-        {
-          "platform": "次元黄页",
-          "url": "https://www.yunmanzhan.com/index.php?search=%E3%80%90%E7%BE%A4%E6%98%9F%E5%BD%92%E8%88%AA%E3%80%91%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9F%C3%97%E7%BB%88%E6%9C%AB%E5%9C%B0%20%E5%90%8C%E4%BA%BAONLY%E5%B1%95",
-          "label": "查看发现记录",
-          "primary": false
-        },
-        {
-          "platform": "B站会员购",
-          "url": "https://show.bilibili.com/platform/detail.html?id=1007557",
-          "label": "查看官方票务与嘉宾",
-          "primary": true
-        }
-      ],
-      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
-      "sourceIds": [
-        "yunmanzhan",
-        "bilibili-membership"
-      ],
-      "externalIds": {
-        "yunmanzhan": "13496",
-        "bilibili": "1007557"
-      },
-      "fieldSources": {
-        "discovery": "yunmanzhan",
-        "schedule": "yunmanzhan",
-        "venue": "yunmanzhan",
-        "price": "yunmanzhan",
-        "ticketStatus": "bilibili-membership",
-        "guests": "bilibili-membership"
-      },
-      "verificationLevel": "ticket-verified",
-      "firstSeenAt": "2026-11-22T01:26:47+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
-    },
-    {
-      "id": "yunmanzhan-13607",
-      "name": "第11届CM御宅动漫展",
-      "type": "综合漫展",
-      "province": "河北",
-      "city": "保定",
-      "venue": "万枫酒店",
-      "startDate": "2026-12-20",
-      "endDate": "2026-12-20",
-      "price": "¥45元 起",
-      "ticketStatus": "待票务复核",
-      "guestStatus": "pending",
-      "summary": "由全国漫展黄页发现，票务与嘉宾仍需到 B站会员购、大麦或主办方官宣复核。",
-      "guests": [],
-      "ticketSources": [
-        {
-          "platform": "次元黄页",
-          "url": "https://www.yunmanzhan.com/index.php?search=%E7%AC%AC11%E5%B1%8ACM%E5%BE%A1%E5%AE%85%E5%8A%A8%E6%BC%AB%E5%B1%95",
-          "label": "查看发现记录",
-          "primary": false
-        }
-      ],
-      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
-      "sourceIds": [
-        "yunmanzhan"
-      ],
-      "externalIds": {
-        "yunmanzhan": "13607"
-      },
-      "fieldSources": {
-        "discovery": "yunmanzhan",
-        "schedule": "yunmanzhan",
-        "venue": "yunmanzhan",
-        "price": "yunmanzhan"
-      },
-      "verificationLevel": "discovery-only",
-      "firstSeenAt": "2026-11-23T22:31:08+08:00",
-      "lastSeenAt": "2026-12-20T20:04:01+08:00"
-    },
-    {
-      "id": "bilibili-1007491",
-      "name": "【目结群星】明日方舟同人only 暨 结星杯·阿米娅生日特辑赛",
-      "type": "ONLY同人展",
-      "province": "四川",
-      "city": "成都",
-      "venue": "奇谷米次元街区",
-      "startDate": "2026-12-20",
-      "endDate": "2026-12-20",
-      "price": "¥8.0 起",
-      "ticketStatus": "预售中",
-      "guestStatus": "pending",
-      "summary": "Only同人展；活动、票务与场馆来自 B站会员购公开列表。",
-      "guests": [],
-      "ticketSources": [
-        {
-          "platform": "B站会员购",
-          "url": "https://show.bilibili.com/platform/detail.html?id=1007491",
-          "label": "查看官方票务与嘉宾",
-          "primary": true
-        },
-        {
-          "platform": "次元黄页",
-          "url": "https://www.yunmanzhan.com/index.php?search=%E3%80%90%E7%9B%AE%E7%BB%93%E7%BE%A4%E6%98%9F%E3%80%91%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9F%E5%90%8C%E4%BA%BAonly%20%E6%9A%A8%20%E7%BB%93%E6%98%9F%E6%9D%AF%C2%B7%E9%98%BF%E7%B1%B3%E5%A8%85%E7%94%9F%E6%97%A5%E7%89%B9%E8%BE%91%E8%B5%9B",
-          "label": "查看发现记录",
-          "primary": false
-        }
-      ],
-      "verification": "活动日期、场馆、票价和售票状态来自 B站会员购公开列表；嘉宾只在详情接口返回实名条目后展示。",
-      "sourceIds": [
-        "bilibili-membership",
-        "yunmanzhan"
-      ],
-      "externalIds": {
-        "bilibili": "1007491",
-        "yunmanzhan": "13382"
-      },
-      "fieldSources": {
-        "schedule": "yunmanzhan",
-        "venue": "yunmanzhan",
-        "price": "yunmanzhan",
-        "ticketStatus": "bilibili-membership",
-        "guests": "bilibili-membership",
-        "discovery": "yunmanzhan"
-      },
-      "verificationLevel": "ticket-verified",
-      "firstSeenAt": "2026-11-06T07:36:18+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
-    },
-    {
-      "id": "yunmanzhan-13608",
-      "name": "嘻米鹿·异次元展2.0",
-      "type": "综合漫展",
-      "province": "广东",
-      "city": "广州",
-      "venue": "派庄园摄影基地",
-      "startDate": "2026-12-20",
-      "endDate": "2026-12-20",
-      "price": "¥80.1元 起",
-      "ticketStatus": "待票务复核",
-      "guestStatus": "pending",
-      "summary": "由全国漫展黄页发现，票务与嘉宾仍需到 B站会员购、大麦或主办方官宣复核。",
-      "guests": [],
-      "ticketSources": [
-        {
-          "platform": "次元黄页",
-          "url": "https://www.yunmanzhan.com/index.php?search=%E5%98%BB%E7%B1%B3%E9%B9%BF%C2%B7%E5%BC%82%E6%AC%A1%E5%85%83%E5%B1%952.0",
-          "label": "查看发现记录",
-          "primary": false
-        }
-      ],
-      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
-      "sourceIds": [
-        "yunmanzhan"
-      ],
-      "externalIds": {
-        "yunmanzhan": "13608"
-      },
-      "fieldSources": {
-        "discovery": "yunmanzhan",
-        "schedule": "yunmanzhan",
-        "venue": "yunmanzhan",
-        "price": "yunmanzhan"
-      },
-      "verificationLevel": "discovery-only",
-      "firstSeenAt": "2026-11-23T22:31:08+08:00",
-      "lastSeenAt": "2026-12-20T20:04:01+08:00"
-    },
-    {
-      "id": "yunmanzhan-13497",
-      "name": "星月动漫展",
-      "type": "综合漫展",
-      "province": "辽宁",
-      "city": "锦州",
-      "venue": "锦州市大商集团锦华商场2楼",
-      "startDate": "2026-12-20",
-      "endDate": "2026-12-20",
-      "price": "¥35元 起",
-      "ticketStatus": "待票务复核",
-      "guestStatus": "pending",
-      "summary": "由全国漫展黄页发现，票务与嘉宾仍需到 B站会员购、大麦或主办方官宣复核。",
-      "guests": [],
-      "ticketSources": [
-        {
-          "platform": "次元黄页",
-          "url": "https://www.yunmanzhan.com/index.php?search=%E6%98%9F%E6%9C%88%E5%8A%A8%E6%BC%AB%E5%B1%95",
-          "label": "查看发现记录",
-          "primary": false
-        }
-      ],
-      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
-      "sourceIds": [
-        "yunmanzhan"
-      ],
-      "externalIds": {
-        "yunmanzhan": "13497"
-      },
-      "fieldSources": {
-        "discovery": "yunmanzhan",
-        "schedule": "yunmanzhan",
-        "venue": "yunmanzhan",
-        "price": "yunmanzhan"
-      },
-      "verificationLevel": "discovery-only",
-      "firstSeenAt": "2026-11-23T00:13:18+08:00",
-      "lastSeenAt": "2026-12-20T20:04:01+08:00"
-    },
-    {
-      "id": "yunmanzhan-13140",
-      "name": "潮汐明日方舟同人only孤冠终曲",
-      "type": "IP ONLY",
-      "province": "江西",
-      "city": "南昌",
-      "venue": "昌南文化中心大剧院",
-      "startDate": "2026-12-20",
-      "endDate": "2026-12-20",
-      "price": "¥78元 起",
-      "ticketStatus": "待票务复核",
-      "guestStatus": "pending",
-      "summary": "由全国漫展黄页发现，票务与嘉宾仍需到 B站会员购、大麦或主办方官宣复核。",
-      "guests": [],
-      "ticketSources": [
-        {
-          "platform": "次元黄页",
-          "url": "https://www.yunmanzhan.com/index.php?search=%E6%BD%AE%E6%B1%90%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9F%E5%90%8C%E4%BA%BAonly%E5%AD%A4%E5%86%A0%E7%BB%88%E6%9B%B2",
-          "label": "查看发现记录",
-          "primary": false
-        }
-      ],
-      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
-      "sourceIds": [
-        "yunmanzhan"
-      ],
-      "externalIds": {
-        "yunmanzhan": "13140"
-      },
-      "fieldSources": {
-        "discovery": "yunmanzhan",
-        "schedule": "yunmanzhan",
-        "venue": "yunmanzhan",
-        "price": "yunmanzhan"
-      },
-      "verificationLevel": "discovery-only",
-      "firstSeenAt": "2026-11-23T00:13:18+08:00",
-      "lastSeenAt": "2026-12-20T20:04:01+08:00"
-    },
-    {
-      "id": "yunmanzhan-13256",
-      "name": "THO同人only9·国潮来袭",
-      "type": "IP ONLY",
-      "province": "江苏",
-      "city": "南京",
-      "venue": "御和圆大酒店",
-      "startDate": "2026-12-20",
-      "endDate": "2026-12-20",
-      "price": "¥65元 起",
-      "ticketStatus": "待票务复核",
-      "guestStatus": "pending",
-      "summary": "由全国漫展黄页发现，票务与嘉宾仍需到 B站会员购、大麦或主办方官宣复核。",
-      "guests": [],
-      "ticketSources": [
-        {
-          "platform": "次元黄页",
-          "url": "https://www.yunmanzhan.com/index.php?search=THO%E5%90%8C%E4%BA%BAonly9%C2%B7%E5%9B%BD%E6%BD%AE%E6%9D%A5%E8%A2%AD",
-          "label": "查看发现记录",
-          "primary": false
-        }
-      ],
-      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
-      "sourceIds": [
-        "yunmanzhan"
-      ],
-      "externalIds": {
-        "yunmanzhan": "13256"
-      },
-      "fieldSources": {
-        "discovery": "yunmanzhan",
-        "schedule": "yunmanzhan",
-        "venue": "yunmanzhan",
-        "price": "yunmanzhan"
-      },
-      "verificationLevel": "discovery-only",
-      "firstSeenAt": "2026-11-23T00:13:18+08:00",
-      "lastSeenAt": "2026-12-20T20:04:01+08:00"
-    },
-    {
-      "id": "bilibili-1008690",
-      "name": "key社同人Only派对",
-      "type": "livehouse",
-      "province": "上海",
-      "city": "上海",
-      "venue": "上滨生活广场",
-      "startDate": "2026-12-20",
-      "endDate": "2026-12-20",
-      "price": "¥78 起",
-      "ticketStatus": "预售中",
-      "guestStatus": "announced",
-      "summary": "livehouse；活动、票务与场馆来自 B站会员购公开列表。",
-      "guests": [
-        {
-          "name": "反夏线乐队",
-          "role": "参展嘉宾",
-          "date": "2026-12-20"
-        }
-      ],
-      "ticketSources": [
-        {
-          "platform": "B站会员购",
-          "url": "https://show.bilibili.com/platform/detail.html?id=1008690",
-          "label": "查看官方票务与嘉宾",
-          "primary": true
-        }
-      ],
-      "verification": "活动与实名嘉宾条目来自 B站会员购公开详情接口；多日活动如未标注逐日出席，日期仍以主办方现场官宣为准。",
-      "sourceIds": [
-        "bilibili-membership"
-      ],
-      "externalIds": {
-        "bilibili": "1008690"
-      },
-      "fieldSources": {
-        "schedule": "bilibili-membership",
-        "venue": "bilibili-membership",
-        "price": "bilibili-membership",
-        "ticketStatus": "bilibili-membership",
-        "guests": "bilibili-membership"
-      },
-      "verificationLevel": "guest-verified",
-      "firstSeenAt": "2026-12-08T12:59:23+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
-    },
-    {
-      "id": "yunmanzhan-13764",
-      "name": "次元映画动漫嘉年华",
-      "type": "综合漫展",
-      "province": "广东",
-      "city": "深圳",
-      "venue": "果动漫摄次元基地",
-      "startDate": "2026-12-20",
-      "endDate": "2026-12-20",
-      "price": "¥49元 起",
-      "ticketStatus": "待票务复核",
-      "guestStatus": "pending",
-      "summary": "由全国漫展黄页发现，票务与嘉宾仍需到 B站会员购、大麦或主办方官宣复核。",
-      "guests": [],
-      "ticketSources": [
-        {
-          "platform": "次元黄页",
-          "url": "https://www.yunmanzhan.com/index.php?search=%E6%AC%A1%E5%85%83%E6%98%A0%E7%94%BB%E5%8A%A8%E6%BC%AB%E5%98%89%E5%B9%B4%E5%8D%8E",
-          "label": "查看发现记录",
-          "primary": false
-        }
-      ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
-      "sourceIds": [
-        "yunmanzhan"
-      ],
-      "externalIds": {
-        "yunmanzhan": "13764"
-      },
-      "fieldSources": {
-        "discovery": "yunmanzhan",
-        "schedule": "yunmanzhan",
-        "venue": "yunmanzhan",
-        "price": "yunmanzhan"
-      },
-      "verificationLevel": "discovery-only",
-      "firstSeenAt": "2026-12-06T21:22:51+08:00",
-      "lastSeenAt": "2026-12-15T12:59:47+08:00"
-    },
-    {
-      "id": "bilibili-1007766",
-      "name": "音企同人ONLY",
-      "type": "ONLY同人展",
-      "province": "广东",
-      "city": "深圳",
-      "venue": "深圳MAO Livehouse（海上世界店）",
-      "startDate": "2026-12-20",
-      "endDate": "2026-12-20",
-      "price": "¥108 起",
-      "ticketStatus": "预售中",
-      "guestStatus": "announced",
-      "summary": "Only同人展；活动、票务与场馆来自 B站会员购公开列表。",
-      "guests": [
-        {
-          "name": "肥肥你是谁",
-          "role": "Coser",
-          "date": "2026-12-20"
-        },
-        {
-          "name": "肥肥",
-          "role": "Coser",
-          "date": "2026-12-20"
-        }
-      ],
-      "ticketSources": [
-        {
-          "platform": "B站会员购",
-          "url": "https://show.bilibili.com/platform/detail.html?id=1007766",
-          "label": "查看官方票务与嘉宾",
-          "primary": true
-        },
-        {
-          "platform": "次元黄页",
-          "url": "https://www.yunmanzhan.com/index.php?search=%E9%9F%B3%E4%BC%81%E5%90%8C%E4%BA%BAONLY",
-          "label": "查看发现记录",
-          "primary": false
-        }
-      ],
-      "verification": "活动与实名嘉宾条目来自 B站会员购公开详情接口；多日活动如未标注逐日出席，日期仍以主办方现场官宣为准。",
-      "sourceIds": [
-        "bilibili-membership",
-        "yunmanzhan"
-      ],
-      "externalIds": {
-        "bilibili": "1007766",
-        "yunmanzhan": "13498"
-      },
-      "fieldSources": {
-        "schedule": "yunmanzhan",
-        "venue": "yunmanzhan",
-        "price": "yunmanzhan",
-        "ticketStatus": "bilibili-membership",
-        "guests": "bilibili-membership",
-        "discovery": "yunmanzhan"
-      },
-      "verificationLevel": "guest-verified",
-      "firstSeenAt": "2026-11-14T05:58:55+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
-    },
-    {
-      "id": "bilibili-1008710",
-      "name": "音企ONLY同人圣诞特别活动",
-      "type": "ONLY同人展",
-      "province": "广东",
-      "city": "深圳",
-      "venue": "深圳MAO Livehouse（海上世界店）",
-      "startDate": "2026-12-20",
-      "endDate": "2026-12-20",
-      "price": "¥128 起",
-      "ticketStatus": "预售中",
-      "guestStatus": "announced",
-      "summary": "Only同人展；活动、票务与场馆来自 B站会员购公开列表。",
-      "guests": [
-        {
-          "name": "肥肥你是谁",
-          "role": "Coser",
-          "date": "2026-12-20"
-        },
-        {
-          "name": "肥肥",
-          "role": "Coser",
-          "date": "2026-12-20"
-        },
-        {
-          "name": "玉玉",
-          "role": "参展嘉宾",
-          "date": "2026-12-20"
-        }
-      ],
-      "ticketSources": [
-        {
-          "platform": "B站会员购",
-          "url": "https://show.bilibili.com/platform/detail.html?id=1008710",
-          "label": "查看官方票务与嘉宾",
-          "primary": true
-        },
-        {
-          "platform": "次元黄页",
-          "url": "https://www.yunmanzhan.com/index.php?search=%E5%81%B6%E5%83%8F%E9%9F%B3%E4%B9%90%E4%BC%81%E5%88%92%E5%90%8C%E4%BA%BAONLY-%E5%9C%A3%E8%AF%9E%E7%89%B9%E5%88%AB%E6%B4%BB%E5%8A%A8",
-          "label": "查看发现记录",
-          "primary": false
-        }
-      ],
-      "verification": "活动与实名嘉宾条目来自 B站会员购公开详情接口；多日活动如未标注逐日出席，日期仍以主办方现场官宣为准。",
-      "sourceIds": [
-        "bilibili-membership",
-        "yunmanzhan"
-      ],
-      "externalIds": {
-        "bilibili": "1008710",
-        "yunmanzhan": "13948"
-      },
-      "fieldSources": {
-        "schedule": "yunmanzhan",
-        "venue": "yunmanzhan",
-        "price": "yunmanzhan",
-        "ticketStatus": "bilibili-membership",
-        "guests": "bilibili-membership",
-        "discovery": "yunmanzhan"
-      },
-      "verificationLevel": "guest-verified",
-      "firstSeenAt": "2026-12-15T12:59:47+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
-    },
-    {
-      "id": "bilibili-1008497",
-      "name": "BanGDream 同人ONLY 3RD DAY2",
-      "type": "ONLY同人展",
-      "province": "湖北",
-      "city": "武汉",
-      "venue": "昙华林旅岛营地·烤肉酒场·团建",
-      "startDate": "2026-12-20",
-      "endDate": "2026-12-20",
-      "price": "¥72 起",
-      "ticketStatus": "预售中",
-      "guestStatus": "pending",
-      "summary": "Only同人展；活动、票务与场馆来自 B站会员购公开列表。",
-      "guests": [],
-      "ticketSources": [
-        {
-          "platform": "B站会员购",
-          "url": "https://show.bilibili.com/platform/detail.html?id=1008497",
-          "label": "查看官方票务与嘉宾",
-          "primary": true
-        },
-        {
-          "platform": "次元黄页",
-          "url": "https://www.yunmanzhan.com/index.php?search=BanGDream%20%E5%90%8C%E4%BA%BAONLY%203RD%20DAY2",
-          "label": "查看发现记录",
-          "primary": false
-        }
-      ],
-      "verification": "活动日期、场馆、票价和售票状态来自 B站会员购公开列表；嘉宾只在详情接口返回实名条目后展示。",
-      "sourceIds": [
-        "bilibili-membership",
-        "yunmanzhan"
-      ],
-      "externalIds": {
-        "bilibili": "1008497",
-        "yunmanzhan": "13765"
-      },
-      "fieldSources": {
-        "schedule": "yunmanzhan",
-        "venue": "yunmanzhan",
-        "price": "yunmanzhan",
-        "ticketStatus": "bilibili-membership",
-        "guests": "bilibili-membership",
-        "discovery": "yunmanzhan"
-      },
-      "verificationLevel": "ticket-verified",
-      "firstSeenAt": "2026-12-04T04:43:02+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008611",
@@ -1001,7 +116,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-07T23:09:07+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008525",
@@ -1041,7 +156,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-04T04:43:02+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008657",
@@ -1103,8 +218,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-07T23:09:07+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008615",
@@ -1153,7 +268,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-16T10:14:40+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "yunmanzhan-13770",
@@ -1291,8 +406,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-11T09:29:35+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "yunmanzhan-13027",
@@ -1431,8 +546,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-20T17:57:56+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "yunmanzhan-13141",
@@ -1571,8 +686,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-20T17:57:56+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008110",
@@ -1621,7 +736,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-29T05:42:33+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008450",
@@ -1686,8 +801,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-01T17:34:04+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008766",
@@ -1742,8 +857,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-11T09:29:35+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "yunmanzhan-13771",
@@ -1987,7 +1102,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-29T05:42:33+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008196",
@@ -2036,7 +1151,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-28T10:39:07+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "yunmanzhan-13501",
@@ -2124,7 +1239,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-12T08:36:47+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "yunmanzhan-13961",
@@ -2284,8 +1399,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-04T04:43:02+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008263",
@@ -2325,7 +1440,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-26T21:50:38+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "yunmanzhan-13502",
@@ -2629,8 +1744,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-23T05:44:38+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "yunmanzhan-14278",
@@ -2903,8 +2018,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-11T09:29:35+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "yunmanzhan-13615",
@@ -3004,8 +2119,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-07T05:27:56+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "yunmanzhan-13505",
@@ -3171,7 +2286,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-12T17:28:11+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "yunmanzhan-13769",
@@ -3259,7 +2374,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-16T21:28:19+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1009046",
@@ -3315,8 +2430,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-17T18:55:31+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "yunmanzhan-13617",
@@ -3404,7 +2519,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-12T01:52:06+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "yunmanzhan-12499",
@@ -3509,8 +2624,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-15T23:06:09+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "yunmanzhan-11880",
@@ -3598,7 +2713,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-16T08:22:00+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "yunmanzhan-13777",
@@ -3803,7 +2918,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-13T16:53:07+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008822",
@@ -3883,8 +2998,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-13T16:53:07+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1009127",
@@ -3933,7 +3048,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-18T22:58:18+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "yunmanzhan-13143",
@@ -4027,8 +3142,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-25T08:38:45+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008838",
@@ -4077,7 +3192,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-13T16:53:07+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008235",
@@ -4175,8 +3290,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-25T19:12:57+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "yunmanzhan-13262",
@@ -4215,7 +3330,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2026-11-29T05:42:33+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "yunmanzhan-13966",
@@ -4254,7 +3369,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2026-12-16T10:14:40+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "yunmanzhan-13148",
@@ -4293,7 +3408,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2026-12-16T10:14:40+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1009222",
@@ -4383,8 +3498,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-23T01:31:11+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008628",
@@ -4438,8 +3553,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-07T23:09:07+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "yunmanzhan-14147",
@@ -4478,7 +3593,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2026-12-26T20:54:37+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008943",
@@ -4527,7 +3642,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-17T18:55:31+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008957",
@@ -4582,8 +3697,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-18T01:53:48+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "yunmanzhan-13779",
@@ -4622,7 +3737,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2026-12-06T21:22:51+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008523",
@@ -4662,7 +3777,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-22T03:47:24+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008603",
@@ -4731,8 +3846,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-07T23:09:07+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1007898",
@@ -4772,7 +3887,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-18T10:35:10+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008678",
@@ -4828,8 +3943,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-08T12:59:23+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008809",
@@ -4869,7 +3984,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-11T09:29:35+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008038",
@@ -4949,7 +4064,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-05T08:53:49+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1007849",
@@ -4989,7 +4104,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-16T17:34:10+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008443",
@@ -5060,8 +4175,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-01T17:34:04+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1006050",
@@ -5101,7 +4216,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-09-15T03:19:42+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008506",
@@ -5141,7 +4256,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-05T00:56:33+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008147",
@@ -5187,8 +4302,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-25T08:38:45+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1005785",
@@ -5228,7 +4343,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-09-08T06:48:27+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008920",
@@ -5268,7 +4383,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-16T17:19:50+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008489",
@@ -5319,8 +4434,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-18T22:58:18+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008309",
@@ -5369,8 +4484,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-28T10:39:07+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008740",
@@ -5436,8 +4551,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-11T09:29:35+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1007430",
@@ -5550,8 +4665,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-06T00:25:48+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008554",
@@ -5602,8 +4717,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-05T08:53:49+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1007587",
@@ -5643,7 +4758,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-10T04:41:00+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008387",
@@ -5683,7 +4798,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-02T13:43:23+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008899",
@@ -5739,8 +4854,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-17T10:20:36+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1007874",
@@ -5825,8 +4940,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-07T11:24:20+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008707",
@@ -5895,8 +5010,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-11T09:29:35+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008028",
@@ -5936,7 +5051,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-23T05:44:38+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1007842",
@@ -6012,8 +5127,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-16T17:34:10+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1007725",
@@ -6053,7 +5168,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-12T01:52:06+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1007472",
@@ -6093,7 +5208,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-06T00:25:48+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1009325",
@@ -6133,7 +5248,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-25T21:37:58+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1007728",
@@ -6302,8 +5417,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-26T05:38:01+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008793",
@@ -6343,7 +5458,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-11T09:29:35+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1007492",
@@ -6383,7 +5498,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-06T07:36:18+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008558",
@@ -6423,7 +5538,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-05T08:53:49+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008355",
@@ -6469,8 +5584,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-29T05:42:33+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008182",
@@ -6510,7 +5625,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-25T08:38:45+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1007423",
@@ -6550,7 +5665,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-06T07:36:18+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008834",
@@ -6590,7 +5705,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-24T03:55:42+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008417",
@@ -6630,7 +5745,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-02T13:43:23+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1007765",
@@ -6670,7 +5785,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-14T05:58:55+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008688",
@@ -6710,7 +5825,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-10T01:52:30+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008661",
@@ -6761,8 +5876,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-08T12:59:23+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008644",
@@ -6802,7 +5917,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-07T23:09:07+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008191",
@@ -6842,7 +5957,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-26T05:38:01+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008469",
@@ -6893,8 +6008,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-04T04:43:02+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008425",
@@ -6934,7 +6049,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-02T13:43:23+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1007777",
@@ -6974,7 +6089,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-14T05:58:55+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1007712",
@@ -7014,7 +6129,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-13T07:38:18+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1007453",
@@ -7175,8 +6290,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-06T00:25:48+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1007382",
@@ -7222,8 +6337,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-06T00:25:48+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1006001",
@@ -7279,8 +6394,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-09-12T08:15:51+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008960",
@@ -7320,7 +6435,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-17T18:55:31+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008862",
@@ -7366,8 +6481,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-21T01:15:58+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1007518",
@@ -7413,8 +6528,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-07T05:27:56+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008840",
@@ -7475,8 +6590,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-26T13:45:26+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008483",
@@ -7612,8 +6727,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-05T00:56:33+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008634",
@@ -7664,8 +6779,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-07T23:09:07+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1009288",
@@ -7711,8 +6826,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-26T20:54:37+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008440",
@@ -7752,7 +6867,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-01T17:34:04+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008542",
@@ -7833,8 +6948,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-04T04:43:02+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1009302",
@@ -7880,8 +6995,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-26T13:45:26+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1009294",
@@ -7921,7 +7036,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-26T13:45:26+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008419",
@@ -7961,7 +7076,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-01T17:34:04+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008420",
@@ -8001,7 +7116,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-01T17:34:04+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008585",
@@ -8047,8 +7162,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-05T00:56:33+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008934",
@@ -8088,7 +7203,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-26T20:54:37+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008612",
@@ -8174,8 +7289,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-27T13:36:53+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1007764",
@@ -8215,7 +7330,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-14T05:58:55+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1007414",
@@ -8255,7 +7370,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-06T00:25:48+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008700",
@@ -8416,8 +7531,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-10T01:52:30+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008632",
@@ -8513,8 +7628,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-07T23:09:07+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008307",
@@ -8585,8 +7700,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-06T21:22:51+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008244",
@@ -8626,7 +7741,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-28T10:39:07+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008770",
@@ -8666,7 +7781,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-11T09:29:35+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1006551",
@@ -8847,8 +7962,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-10-09T03:55:05+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008697",
@@ -8899,8 +8014,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-11T09:29:35+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008275",
@@ -8969,8 +8084,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-28T10:39:07+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008353",
@@ -9016,8 +8131,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-28T10:39:07+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008230",
@@ -9093,8 +8208,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-25T19:12:57+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1007517",
@@ -9134,7 +8249,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-07T05:27:56+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008544",
@@ -9203,8 +8318,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-04T04:43:02+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1007533",
@@ -9244,7 +8359,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-23T22:31:08+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008487",
@@ -9333,8 +8448,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-04T04:43:02+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008579",
@@ -9415,8 +8530,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-05T00:56:33+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1007682",
@@ -9456,7 +8571,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-13T07:38:18+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1007980",
@@ -9517,8 +8632,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-20T17:57:56+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1007703",
@@ -9558,7 +8673,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-13T07:38:18+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008340",
@@ -9598,7 +8713,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-28T10:39:07+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008119",
@@ -9684,8 +8799,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-23T22:31:08+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008522",
@@ -9725,7 +8840,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-04T04:43:02+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008031",
@@ -9765,7 +8880,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-21T02:34:58+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1007368",
@@ -9811,8 +8926,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-02T23:41:39+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008262",
@@ -9852,7 +8967,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-26T21:50:38+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1007835",
@@ -9938,8 +9053,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-17T04:24:47+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008116",
@@ -9979,7 +9094,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-23T22:31:08+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008520",
@@ -10019,7 +9134,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-04T04:43:02+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1007635",
@@ -10080,8 +9195,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-10T12:05:03+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008287",
@@ -10142,8 +9257,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-28T10:39:07+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008033",
@@ -10183,7 +9298,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-21T02:34:58+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1007809",
@@ -10239,8 +9354,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-14T05:58:55+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1007834",
@@ -10280,7 +9395,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-16T17:34:10+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1007481",
@@ -10346,8 +9461,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-06T07:36:18+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008170",
@@ -10387,7 +9502,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-25T08:38:45+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1007434",
@@ -10427,7 +9542,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-06T00:25:48+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008181",
@@ -10473,8 +9588,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-01T17:34:04+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008408",
@@ -10514,7 +9629,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-01T17:34:04+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008610",
@@ -10554,7 +9669,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-07T23:09:07+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1007948",
@@ -10610,8 +9725,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-19T08:18:46+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008574",
@@ -10672,8 +9787,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-06T21:22:51+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008683",
@@ -10713,7 +9828,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-08T12:59:23+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008189",
@@ -10753,7 +9868,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-26T05:38:01+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008306",
@@ -10798,8 +9913,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-01T17:34:04+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1009006",
@@ -10845,8 +9960,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-17T10:20:36+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1007326",
@@ -10892,8 +10007,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-05T01:58:09+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1007843",
@@ -10942,8 +10057,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-16T17:34:10+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1007902",
@@ -10999,8 +10114,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-06T21:22:51+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008694",
@@ -11040,7 +10155,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-10T01:52:30+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008566",
@@ -11080,7 +10195,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-06T21:22:51+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008513",
@@ -11120,7 +10235,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-05T00:56:33+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1007385",
@@ -11186,8 +10301,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-06T00:25:48+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008334",
@@ -11227,7 +10342,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-28T20:55:53+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1007429",
@@ -11278,8 +10393,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-06T00:25:48+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008983",
@@ -11325,8 +10440,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-17T18:55:31+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008945",
@@ -11366,7 +10481,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-17T10:20:36+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1007620",
@@ -11417,8 +10532,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-10T04:41:00+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008445",
@@ -11458,7 +10573,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-04T04:43:02+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008446",
@@ -11498,7 +10613,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-04T04:43:02+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1007457",
@@ -11538,7 +10653,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-06T00:25:48+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1007713",
@@ -11584,8 +10699,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-12T08:36:47+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1007991",
@@ -11625,7 +10740,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-20T17:57:56+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008466",
@@ -11665,7 +10780,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-04T04:43:02+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1007805",
@@ -11705,7 +10820,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-14T05:58:55+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008423",
@@ -11745,7 +10860,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-01T17:34:04+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008753",
@@ -11785,7 +10900,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-11T09:29:35+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008507",
@@ -11825,7 +10940,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-05T00:56:33+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1007342",
@@ -11865,7 +10980,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-04T05:44:18+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1007390",
@@ -11916,8 +11031,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-04T05:44:18+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008333",
@@ -11957,7 +11072,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-28T10:39:07+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1007400",
@@ -12018,8 +11133,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-05T07:37:21+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008677",
@@ -12059,7 +11174,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-08T12:59:23+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008030",
@@ -12132,8 +11247,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-21T02:34:58+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008515",
@@ -12173,7 +11288,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-04T04:43:02+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1007608",
@@ -12224,8 +11339,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-10T04:41:00+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008358",
@@ -12286,8 +11401,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-28T20:55:53+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008586",
@@ -12327,7 +11442,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-05T00:56:33+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1007681",
@@ -12403,8 +11518,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-13T07:38:18+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008199",
@@ -12444,7 +11559,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-25T19:12:57+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1007656",
@@ -12484,7 +11599,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-10T20:34:12+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1007760",
@@ -12524,7 +11639,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-13T07:38:18+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008769",
@@ -12580,8 +11695,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-11T09:29:35+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008605",
@@ -12646,8 +11761,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-07T11:24:20+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008514",
@@ -12703,8 +11818,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-05T00:56:33+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008197",
@@ -12765,8 +11880,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-25T19:12:57+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008190",
@@ -12806,7 +11921,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-26T21:50:38+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1007704",
@@ -12846,7 +11961,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-12T08:36:47+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008192",
@@ -12886,7 +12001,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-28T10:39:07+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008882",
@@ -12937,8 +12052,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-16T17:19:50+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008485",
@@ -13004,8 +12119,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-04T04:43:02+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008633",
@@ -13045,7 +12160,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-07T23:09:07+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008243",
@@ -13091,8 +12206,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-25T19:12:57+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008570",
@@ -13145,8 +12260,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-05T00:56:33+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008620",
@@ -13232,8 +12347,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-07T23:09:07+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00",
-      "guestUpdatedAt": "2026-12-27"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00",
+      "guestUpdatedAt": "2026-12-28"
     },
     {
       "id": "bilibili-1008129",
@@ -13273,7 +12388,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-24T12:58:25+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     },
     {
       "id": "bilibili-1008364",
@@ -13313,15 +12428,15 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-28T10:39:07+08:00",
-      "lastSeenAt": "2026-12-27T21:05:39+08:00"
+      "lastSeenAt": "2026-12-28T02:50:53+08:00"
     }
   ],
   "sourceHealth": [
     {
       "sourceId": "bilibili-membership",
       "status": "partial",
-      "checkedAt": "2026-12-27T21:05:39+08:00",
-      "itemCount": 25,
+      "checkedAt": "2026-12-28T02:50:53+08:00",
+      "itemCount": 26,
       "detailChecks": 206,
       "detailFailures": 2,
       "note": "列表正常，但部分详情页暂时不可用；相关活动保留上一版嘉宾。"
@@ -13329,8 +12444,8 @@
     {
       "sourceId": "yunmanzhan",
       "status": "healthy",
-      "checkedAt": "2026-12-27T21:05:39+08:00",
-      "itemCount": 36,
+      "checkedAt": "2026-12-28T02:50:53+08:00",
+      "itemCount": 10,
       "pagesChecked": 4,
       "coverageMode": "quick",
       "note": "本轮为高频轻量扫描；完整覆盖由每日任务补齐，不会因未出现在本轮而删除活动。"
@@ -13338,14 +12453,14 @@
     {
       "sourceId": "damai",
       "status": "manual-review",
-      "checkedAt": "2026-12-27T21:05:39+08:00",
+      "checkedAt": "2026-12-28T02:50:53+08:00",
       "itemCount": 0,
       "note": "公开搜索页动态化且无稳定匿名接口；仅作为大型活动票务复核源，不自动推断嘉宾。"
     },
     {
       "sourceId": "organizer",
       "status": "manual-review",
-      "checkedAt": "2026-12-27T21:05:39+08:00",
+      "checkedAt": "2026-12-28T02:50:53+08:00",
       "itemCount": 0,
       "note": "逐日出席、签售和临时变更仍以主办方官宣人工复核。"
     }
@@ -14680,10 +13795,10 @@
     }
   ],
   "stats": {
-    "eventCount": 253,
-    "guestVerifiedEvents": 100,
-    "guestCount": 506,
-    "discoveryOnlyEvents": 47,
-    "generatedAt": "2026-12-27T21:05:39+08:00"
+    "eventCount": 235,
+    "guestVerifiedEvents": 95,
+    "guestCount": 489,
+    "discoveryOnlyEvents": 37,
+    "generatedAt": "2026-12-28T02:50:53+08:00"
   }
 }
