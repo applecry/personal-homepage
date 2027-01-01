@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2027-01-01T17:41:33+08:00",
-  "checkedAt": "2027-01-01T17:41:33+08:00",
-  "coverage": "中国大陆未来 120 天 ACGN 漫展；B站会员购官方列表 + 次元黄页高频轻量扫描（本轮 4 页、193 条），嘉宾仅展示平台结构化名单或主办方官宣",
+  "updatedAt": "2027-01-02T02:09:44+08:00",
+  "checkedAt": "2027-01-02T02:09:44+08:00",
+  "coverage": "中国大陆未来 120 天 ACGN 漫展；B站会员购官方列表 + 次元黄页高频轻量扫描（本轮 4 页、192 条），嘉宾仅展示平台结构化名单或主办方官宣",
   "policy": "广覆盖发现不等于嘉宾确认；票务事实优先 B站会员购和大麦，嘉宾名单仅采用 B站结构化详情或主办方官宣，抓取失败保留上一版并公开来源健康度。",
   "sources": [
     {
@@ -76,7 +76,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-10-10T20:26:11+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1008611",
@@ -116,47 +116,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-07T23:09:07+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
-    },
-    {
-      "id": "bilibili-1008525",
-      "name": "VocaloXx with OTALAB 未来前夜同人演出",
-      "type": "音乐会",
-      "province": "四川",
-      "city": "成都",
-      "venue": "NUSPACE纽空间",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-25",
-      "price": "¥78 起",
-      "ticketStatus": "预售中",
-      "guestStatus": "pending",
-      "summary": "音乐会；活动、票务与场馆来自 B站会员购公开列表。",
-      "guests": [],
-      "ticketSources": [
-        {
-          "platform": "B站会员购",
-          "url": "https://show.bilibili.com/platform/detail.html?id=1008525",
-          "label": "查看官方票务与嘉宾",
-          "primary": true
-        }
-      ],
-      "verification": "活动日期、场馆、票价和售票状态来自 B站会员购公开列表；嘉宾只在详情接口返回实名条目后展示。",
-      "sourceIds": [
-        "bilibili-membership"
-      ],
-      "externalIds": {
-        "bilibili": "1008525"
-      },
-      "fieldSources": {
-        "schedule": "bilibili-membership",
-        "venue": "bilibili-membership",
-        "price": "bilibili-membership",
-        "ticketStatus": "bilibili-membership",
-        "guests": "bilibili-membership"
-      },
-      "verificationLevel": "ticket-verified",
-      "firstSeenAt": "2026-12-04T04:43:02+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1008657",
@@ -218,8 +178,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-07T23:09:07+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "bilibili-1008615",
@@ -268,7 +228,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-16T10:14:40+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13956",
@@ -369,8 +329,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-11T09:29:35+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-13027",
@@ -511,8 +471,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-20T17:57:56+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-13141",
@@ -653,8 +613,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-20T17:57:56+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "bilibili-1008110",
@@ -703,7 +663,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-29T05:42:33+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1008450",
@@ -768,8 +728,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-01T17:34:04+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "bilibili-1008766",
@@ -824,8 +784,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-11T09:29:35+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-13771",
@@ -1038,7 +998,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-29T05:42:33+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1008196",
@@ -1087,7 +1047,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-28T10:39:07+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13501",
@@ -1177,7 +1137,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-12T08:36:47+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13961",
@@ -1341,8 +1301,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-04T04:43:02+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "bilibili-1008263",
@@ -1382,7 +1342,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-26T21:50:38+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13502",
@@ -1690,8 +1650,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-23T05:44:38+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-14278",
@@ -1933,8 +1893,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-11T09:29:35+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-13615",
@@ -2036,8 +1996,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-07T05:27:56+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-13505",
@@ -2209,7 +2169,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-12T17:28:11+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13769",
@@ -2299,7 +2259,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-16T21:28:19+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1009046",
@@ -2355,8 +2315,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-17T18:55:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-13617",
@@ -2446,7 +2406,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-12T01:52:06+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-12499",
@@ -2553,8 +2513,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-15T23:06:09+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-11880",
@@ -2644,7 +2604,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-16T08:22:00+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13777",
@@ -2857,7 +2817,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-13T16:53:07+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1008822",
@@ -2937,8 +2897,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-13T16:53:07+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "bilibili-1009127",
@@ -2987,7 +2947,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-18T22:58:18+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13143",
@@ -3083,8 +3043,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-25T08:38:45+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "bilibili-1008838",
@@ -3133,7 +3093,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-13T16:53:07+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1008235",
@@ -3231,8 +3191,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-25T19:12:57+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-13262",
@@ -3310,7 +3270,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2026-12-16T10:14:40+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13148",
@@ -3449,8 +3409,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-23T01:31:11+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "bilibili-1008628",
@@ -3504,8 +3464,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-07T23:09:07+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-14147",
@@ -3544,7 +3504,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2026-12-26T20:54:37+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1008943",
@@ -3593,7 +3553,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-17T18:55:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1008957",
@@ -3648,8 +3608,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-18T01:53:48+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-13779",
@@ -3688,7 +3648,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2026-12-06T21:22:51+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13276",
@@ -3932,7 +3892,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-22T03:47:24+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1008603",
@@ -4010,8 +3970,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-07T23:09:07+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-11786",
@@ -4099,7 +4059,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-18T10:35:10+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1008678",
@@ -4164,8 +4124,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-08T12:59:23+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-12923",
@@ -4204,7 +4164,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-14306",
@@ -4321,7 +4281,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13263",
@@ -4360,7 +4320,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13521",
@@ -4399,7 +4359,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13627",
@@ -4516,7 +4476,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-10665",
@@ -4555,7 +4515,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13792",
@@ -4633,7 +4593,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13969",
@@ -4789,7 +4749,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1008809",
@@ -4838,7 +4798,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-11T09:29:35+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13399",
@@ -4877,7 +4837,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13151",
@@ -4994,7 +4954,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-5553",
@@ -5033,7 +4993,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13279",
@@ -5072,7 +5032,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13971",
@@ -5189,7 +5149,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-11211",
@@ -5306,7 +5266,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13393",
@@ -5384,7 +5344,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1008038",
@@ -5463,7 +5423,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13158",
@@ -5502,7 +5462,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13264",
@@ -5707,7 +5667,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-05T08:53:49+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13520",
@@ -5746,7 +5706,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13795",
@@ -5873,7 +5833,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-16T17:34:10+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13031",
@@ -5912,7 +5872,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13391",
@@ -6068,7 +6028,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13155",
@@ -6265,8 +6225,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-01T17:34:04+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-13804",
@@ -6305,7 +6265,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13522",
@@ -6344,7 +6304,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13156",
@@ -6510,7 +6470,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-09-15T03:19:42+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13796",
@@ -6598,7 +6558,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-05T00:56:33+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-12483",
@@ -6637,7 +6597,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13153",
@@ -6832,7 +6792,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13794",
@@ -6926,8 +6886,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-25T08:38:45+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-13273",
@@ -7054,7 +7014,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-09-08T06:48:27+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1008920",
@@ -7103,7 +7063,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-16T17:19:50+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13154",
@@ -7259,7 +7219,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13979",
@@ -7298,7 +7258,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-12224",
@@ -7376,7 +7336,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-14143",
@@ -7454,7 +7414,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13970",
@@ -7532,7 +7492,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13389",
@@ -7649,7 +7609,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13159",
@@ -7688,7 +7648,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13395",
@@ -7727,7 +7687,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-10944",
@@ -7766,7 +7726,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13519",
@@ -7805,7 +7765,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-12805",
@@ -7844,7 +7804,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13163",
@@ -7883,7 +7843,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-12822",
@@ -7961,7 +7921,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1008489",
@@ -8021,8 +7981,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-18T22:58:18+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-13157",
@@ -8158,8 +8118,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-28T10:39:07+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-13510",
@@ -8237,7 +8197,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13806",
@@ -8276,7 +8236,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13165",
@@ -8315,7 +8275,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13164",
@@ -8354,7 +8314,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1008740",
@@ -8429,8 +8389,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-11T09:29:35+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-13634",
@@ -8469,7 +8429,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1007430",
@@ -8591,8 +8551,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-06T00:25:48+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-13394",
@@ -8691,8 +8651,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-05T08:53:49+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-12964",
@@ -8848,7 +8808,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13278",
@@ -8887,7 +8847,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13630",
@@ -8926,7 +8886,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1007587",
@@ -8975,7 +8935,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-10T04:41:00+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13150",
@@ -9063,7 +9023,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-02T13:43:23+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13803",
@@ -9102,7 +9062,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13028",
@@ -9323,8 +9283,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-17T10:20:36+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-13791",
@@ -9402,7 +9362,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1007874",
@@ -9496,8 +9456,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-07T11:24:20+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "bilibili-1008707",
@@ -9566,8 +9526,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-11T09:29:35+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-13161",
@@ -9606,7 +9566,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13790",
@@ -9733,7 +9693,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-23T05:44:38+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13517",
@@ -9811,7 +9771,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13032",
@@ -9850,7 +9810,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1007842",
@@ -9935,8 +9895,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-16T17:34:10+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "bilibili-1007725",
@@ -9985,7 +9945,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-12T01:52:06+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13628",
@@ -10063,7 +10023,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-12922",
@@ -10141,7 +10101,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13786",
@@ -10258,7 +10218,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1007472",
@@ -10307,7 +10267,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-06T00:25:48+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13793",
@@ -10424,7 +10384,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1009325",
@@ -10464,7 +10424,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-25T21:37:58+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-12965",
@@ -10503,7 +10463,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-12967",
@@ -10542,7 +10502,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13266",
@@ -10798,8 +10758,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-26T05:38:01+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-13974",
@@ -10901,7 +10861,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -10916,7 +10876,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13817",
@@ -10940,7 +10900,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -10955,7 +10915,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1008754",
@@ -11004,7 +10964,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-30T01:56:12+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13403",
@@ -11028,7 +10988,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -11043,7 +11003,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13041",
@@ -11067,7 +11027,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -11082,7 +11042,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1008793",
@@ -11122,16 +11082,16 @@
         "yunmanzhan": "13983"
       },
       "fieldSources": {
-        "schedule": "bilibili-membership",
-        "venue": "bilibili-membership",
-        "price": "bilibili-membership",
+        "schedule": "yunmanzhan",
+        "venue": "yunmanzhan",
+        "price": "yunmanzhan",
         "ticketStatus": "bilibili-membership",
         "guests": "bilibili-membership",
         "discovery": "yunmanzhan"
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-11T09:29:35+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1007492",
@@ -11180,7 +11140,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-06T07:36:18+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1008558",
@@ -11229,7 +11189,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-05T08:53:49+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13640",
@@ -11253,7 +11213,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -11268,7 +11228,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13644",
@@ -11292,7 +11252,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -11307,7 +11267,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13637",
@@ -11331,7 +11291,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -11346,7 +11306,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13400",
@@ -11370,7 +11330,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -11385,7 +11345,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1008355",
@@ -11440,8 +11400,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-29T05:42:33+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "bilibili-1008182",
@@ -11490,7 +11450,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-25T08:38:45+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13814",
@@ -11514,7 +11474,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -11529,7 +11489,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13639",
@@ -11553,7 +11513,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -11568,7 +11528,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1008644",
@@ -11608,16 +11568,16 @@
         "yunmanzhan": "13984"
       },
       "fieldSources": {
-        "schedule": "bilibili-membership",
-        "venue": "bilibili-membership",
-        "price": "bilibili-membership",
+        "schedule": "yunmanzhan",
+        "venue": "yunmanzhan",
+        "price": "yunmanzhan",
         "ticketStatus": "bilibili-membership",
         "guests": "bilibili-membership",
         "discovery": "yunmanzhan"
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-07T23:09:07+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13037",
@@ -11641,7 +11601,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -11656,7 +11616,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13988",
@@ -11680,7 +11640,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -11695,7 +11655,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13537",
@@ -11719,7 +11679,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -11734,7 +11694,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-12522",
@@ -11758,7 +11718,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -11773,7 +11733,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13818",
@@ -11797,7 +11757,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -11812,7 +11772,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-10928",
@@ -11836,7 +11796,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -11851,7 +11811,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1007423",
@@ -11900,7 +11860,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-06T07:36:18+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13641",
@@ -11924,7 +11884,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -11939,7 +11899,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13401",
@@ -11963,7 +11923,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -11978,7 +11938,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-9409",
@@ -12017,7 +11977,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13281",
@@ -12041,7 +12001,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -12056,7 +12016,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13821",
@@ -12095,7 +12055,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1008834",
@@ -12135,16 +12095,16 @@
         "yunmanzhan": "13985"
       },
       "fieldSources": {
-        "schedule": "bilibili-membership",
-        "venue": "bilibili-membership",
-        "price": "bilibili-membership",
+        "schedule": "yunmanzhan",
+        "venue": "yunmanzhan",
+        "price": "yunmanzhan",
         "ticketStatus": "bilibili-membership",
         "guests": "bilibili-membership",
         "discovery": "yunmanzhan"
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-24T03:55:42+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1008417",
@@ -12193,7 +12153,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-02T13:43:23+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13167",
@@ -12217,7 +12177,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -12232,7 +12192,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1007765",
@@ -12281,7 +12241,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-14T05:58:55+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13035",
@@ -12305,7 +12265,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -12320,7 +12280,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13038",
@@ -12344,7 +12304,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -12359,7 +12319,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13036",
@@ -12383,7 +12343,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -12398,7 +12358,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13815",
@@ -12422,7 +12382,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -12437,7 +12397,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-12720",
@@ -12461,7 +12421,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -12476,7 +12436,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1008688",
@@ -12516,7 +12476,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-10T01:52:30+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13982",
@@ -12540,7 +12500,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -12555,7 +12515,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13406",
@@ -12579,7 +12539,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -12594,7 +12554,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13535",
@@ -12618,7 +12578,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -12633,7 +12593,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-12817",
@@ -12657,7 +12617,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -12672,7 +12632,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13811",
@@ -12696,7 +12656,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -12711,7 +12671,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1008661",
@@ -12762,17 +12722,17 @@
         "yunmanzhan": "13282"
       },
       "fieldSources": {
-        "schedule": "bilibili-membership",
-        "venue": "bilibili-membership",
-        "price": "bilibili-membership",
+        "schedule": "yunmanzhan",
+        "venue": "yunmanzhan",
+        "price": "yunmanzhan",
         "ticketStatus": "bilibili-membership",
         "guests": "bilibili-membership",
         "discovery": "yunmanzhan"
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-08T12:59:23+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-13645",
@@ -12811,7 +12771,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1008191",
@@ -12860,7 +12820,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-26T05:38:01+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13987",
@@ -12884,7 +12844,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -12899,7 +12859,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13166",
@@ -12923,7 +12883,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -12938,7 +12898,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13636",
@@ -12962,7 +12922,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -12977,7 +12937,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1008469",
@@ -13037,8 +12997,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-04T04:43:02+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-13280",
@@ -13062,7 +13022,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -13077,7 +13037,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-12924",
@@ -13101,7 +13061,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -13116,7 +13076,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1008425",
@@ -13156,7 +13116,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-02T13:43:23+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1007777",
@@ -13205,7 +13165,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-14T05:58:55+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1007712",
@@ -13254,7 +13214,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-13T07:38:18+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13405",
@@ -13293,7 +13253,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13534",
@@ -13317,7 +13277,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -13332,7 +13292,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1007453",
@@ -13357,6 +13317,10 @@
           "role": "配音演员"
         },
         {
+          "name": "魔芋",
+          "role": "参展嘉宾"
+        },
+        {
           "name": "萝卜D",
           "role": "参展嘉宾"
         },
@@ -13370,10 +13334,6 @@
         },
         {
           "name": "雪豹",
-          "role": "参展嘉宾"
-        },
-        {
-          "name": "魔芋",
           "role": "参展嘉宾"
         },
         {
@@ -13467,6 +13427,10 @@
         {
           "name": "空调",
           "role": "Coser"
+        },
+        {
+          "name": "慕徵冬泡水大蟑螂",
+          "role": "舞见"
         }
       ],
       "ticketSources": [
@@ -13502,8 +13466,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-06T00:25:48+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-13638",
@@ -13527,7 +13491,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -13542,7 +13506,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13816",
@@ -13566,7 +13530,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -13581,7 +13545,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-12758",
@@ -13605,7 +13569,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -13620,7 +13584,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13040",
@@ -13644,7 +13608,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -13659,7 +13623,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-14139",
@@ -13683,7 +13647,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -13698,7 +13662,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13646",
@@ -13722,7 +13686,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -13737,7 +13701,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-14149",
@@ -13761,7 +13725,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -13776,7 +13740,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1007382",
@@ -13822,8 +13786,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-06T00:25:48+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-13642",
@@ -13847,7 +13811,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -13862,7 +13826,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13989",
@@ -13886,7 +13850,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -13901,7 +13865,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13407",
@@ -13925,7 +13889,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -13940,7 +13904,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13402",
@@ -13964,7 +13928,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -13979,7 +13943,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1006001",
@@ -14044,8 +14008,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-09-12T08:15:51+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "bilibili-1008960",
@@ -14085,7 +14049,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-17T18:55:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13404",
@@ -14109,7 +14073,7 @@
           "primary": false
         }
       ],
-      "verification": "发现源记录状态为“未开始”；尚未取得票务平台或主办方的结构化嘉宾名单。",
+      "verification": "发现源记录状态为“进行中”；尚未取得票务平台或主办方的结构化嘉宾名单。",
       "sourceIds": [
         "yunmanzhan"
       ],
@@ -14124,7 +14088,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13283",
@@ -14163,7 +14127,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13411",
@@ -14202,7 +14166,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13822",
@@ -14241,7 +14205,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13412",
@@ -14280,7 +14244,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13647",
@@ -14319,7 +14283,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13823",
@@ -14358,7 +14322,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1008998",
@@ -14398,16 +14362,16 @@
         "yunmanzhan": "14285"
       },
       "fieldSources": {
-        "schedule": "bilibili-membership",
-        "venue": "bilibili-membership",
-        "price": "bilibili-membership",
+        "schedule": "yunmanzhan",
+        "venue": "yunmanzhan",
+        "price": "yunmanzhan",
         "ticketStatus": "bilibili-membership",
         "guests": "bilibili-membership",
         "discovery": "yunmanzhan"
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-29T09:48:35+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13648",
@@ -14446,7 +14410,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1008862",
@@ -14492,17 +14456,17 @@
         "yunmanzhan": "13991"
       },
       "fieldSources": {
-        "schedule": "bilibili-membership",
-        "venue": "bilibili-membership",
-        "price": "bilibili-membership",
+        "schedule": "yunmanzhan",
+        "venue": "yunmanzhan",
+        "price": "yunmanzhan",
         "ticketStatus": "bilibili-membership",
         "guests": "bilibili-membership",
         "discovery": "yunmanzhan"
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-21T01:15:58+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-13824",
@@ -14541,7 +14505,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13649",
@@ -14580,7 +14544,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13538",
@@ -14619,7 +14583,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1007518",
@@ -14674,8 +14638,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-07T05:27:56+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "bilibili-1008840",
@@ -14736,17 +14700,17 @@
         "yunmanzhan": "13993"
       },
       "fieldSources": {
-        "schedule": "bilibili-membership",
-        "venue": "bilibili-membership",
-        "price": "bilibili-membership",
+        "schedule": "yunmanzhan",
+        "venue": "yunmanzhan",
+        "price": "yunmanzhan",
         "ticketStatus": "bilibili-membership",
         "guests": "bilibili-membership",
         "discovery": "yunmanzhan"
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-26T13:45:26+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-13832",
@@ -14785,7 +14749,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-12866",
@@ -14824,7 +14788,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1008483",
@@ -14969,8 +14933,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-05T00:56:33+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "bilibili-1008634",
@@ -15030,8 +14994,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-07T23:09:07+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "bilibili-1009288",
@@ -15077,8 +15041,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-26T20:54:37+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "bilibili-1008440",
@@ -15127,7 +15091,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-01T17:34:04+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13650",
@@ -15166,7 +15130,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1008542",
@@ -15256,8 +15220,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-04T04:43:02+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-14144",
@@ -15296,7 +15260,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1009302",
@@ -15342,17 +15306,17 @@
         "yunmanzhan": "14104"
       },
       "fieldSources": {
-        "schedule": "bilibili-membership",
-        "venue": "bilibili-membership",
-        "price": "bilibili-membership",
+        "schedule": "yunmanzhan",
+        "venue": "yunmanzhan",
+        "price": "yunmanzhan",
         "ticketStatus": "bilibili-membership",
         "guests": "bilibili-membership",
         "discovery": "yunmanzhan"
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-26T13:45:26+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "bilibili-1009294",
@@ -15392,16 +15356,16 @@
         "yunmanzhan": "14282"
       },
       "fieldSources": {
-        "schedule": "bilibili-membership",
-        "venue": "bilibili-membership",
-        "price": "bilibili-membership",
+        "schedule": "yunmanzhan",
+        "venue": "yunmanzhan",
+        "price": "yunmanzhan",
         "ticketStatus": "bilibili-membership",
         "guests": "bilibili-membership",
         "discovery": "yunmanzhan"
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-26T13:45:26+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1008419",
@@ -15450,7 +15414,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-01T17:34:04+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13168",
@@ -15489,7 +15453,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1008420",
@@ -15538,7 +15502,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-01T17:34:04+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1008585",
@@ -15593,8 +15557,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-05T00:56:33+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-13540",
@@ -15633,7 +15597,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1008934",
@@ -15673,16 +15637,16 @@
         "yunmanzhan": "14283"
       },
       "fieldSources": {
-        "schedule": "bilibili-membership",
-        "venue": "bilibili-membership",
-        "price": "bilibili-membership",
+        "schedule": "yunmanzhan",
+        "venue": "yunmanzhan",
+        "price": "yunmanzhan",
         "ticketStatus": "bilibili-membership",
         "guests": "bilibili-membership",
         "discovery": "yunmanzhan"
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-26T20:54:37+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1008612",
@@ -15777,8 +15741,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-27T13:36:53+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "bilibili-1007764",
@@ -15827,7 +15791,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-14T05:58:55+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-11768",
@@ -15905,7 +15869,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-14311",
@@ -15983,7 +15947,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1007414",
@@ -16032,7 +15996,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-06T00:25:48+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13833",
@@ -16071,7 +16035,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13999",
@@ -16110,7 +16074,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13170",
@@ -16149,7 +16113,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13226",
@@ -16188,7 +16152,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13997",
@@ -16227,7 +16191,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1008700",
@@ -16397,8 +16361,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-10T01:52:30+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "bilibili-1009381",
@@ -16438,7 +16402,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13835",
@@ -16477,7 +16441,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1008632",
@@ -16582,8 +16546,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-07T23:09:07+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-13541",
@@ -16661,7 +16625,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-14001",
@@ -16700,7 +16664,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13171",
@@ -16739,7 +16703,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13415",
@@ -16778,7 +16742,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13651",
@@ -16817,7 +16781,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1008307",
@@ -16897,8 +16861,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-06T21:22:51+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-14289",
@@ -16986,7 +16950,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-28T10:39:07+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-14287",
@@ -17025,7 +16989,7 @@
       },
       "verificationLevel": "discovery-only",
       "firstSeenAt": "2027-01-01T09:38:55+08:00",
-      "lastSeenAt": "2027-01-01T09:38:55+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13416",
@@ -17145,8 +17109,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-30T22:11:50+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-13837",
@@ -17312,7 +17276,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-11T09:29:35+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-14005",
@@ -17736,8 +17700,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-10-09T03:55:05+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-11769",
@@ -17836,8 +17800,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-11T09:29:35+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-14231",
@@ -18023,8 +17987,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-28T10:39:07+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-14294",
@@ -18118,8 +18082,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-28T10:39:07+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-13844",
@@ -18399,8 +18363,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-25T19:12:57+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-14208",
@@ -18566,7 +18530,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-07T05:27:56+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13548",
@@ -18761,8 +18725,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-04T04:43:02+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-14302",
@@ -19123,7 +19087,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-23T22:31:08+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-14297",
@@ -19260,8 +19224,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-04T04:43:02+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-14181",
@@ -19492,8 +19456,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-30T22:11:50+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-14008",
@@ -19817,8 +19781,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-05T00:56:33+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-14296",
@@ -20326,7 +20290,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-13T07:38:18+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13172",
@@ -20435,8 +20399,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-20T17:57:56+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-14129",
@@ -20641,7 +20605,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-13T07:38:18+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1008340",
@@ -20681,7 +20645,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-28T10:39:07+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13662",
@@ -20932,8 +20896,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-23T22:31:08+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-13291",
@@ -21099,7 +21063,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-04T04:43:02+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1008031",
@@ -21148,7 +21112,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-21T02:34:58+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1007368",
@@ -21203,8 +21167,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-02T23:41:39+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-14013",
@@ -21409,7 +21373,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-26T21:50:38+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1007835",
@@ -21504,8 +21468,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-17T04:24:47+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "bilibili-1008116",
@@ -21554,7 +21518,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-23T22:31:08+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13288",
@@ -21771,8 +21735,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-13554",
@@ -21977,7 +21941,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-04T04:43:02+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13667",
@@ -22116,8 +22080,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-10T12:05:03+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-14121",
@@ -22334,8 +22298,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-28T10:39:07+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-14163",
@@ -22423,7 +22387,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-21T02:34:58+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13671",
@@ -22527,8 +22491,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-14T05:58:55+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-13551",
@@ -22655,7 +22619,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-16T17:34:10+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-8867",
@@ -22734,7 +22698,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2027-01-01T17:41:33+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-14016",
@@ -22965,8 +22929,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-06T07:36:18+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "bilibili-1008170",
@@ -23015,7 +22979,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-25T08:38:45+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1007434",
@@ -23064,7 +23028,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-06T00:25:48+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13674",
@@ -23158,8 +23122,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-01T17:34:04+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-14272",
@@ -23325,7 +23289,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-01T17:34:04+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1008610",
@@ -23365,7 +23329,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-07T23:09:07+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1007948",
@@ -23430,8 +23394,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-19T08:18:46+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-13428",
@@ -23579,8 +23543,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-06T21:22:51+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-14027",
@@ -23854,7 +23818,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-30T22:11:50+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13296",
@@ -23942,7 +23906,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-08T12:59:23+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1008189",
@@ -23991,7 +23955,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-26T05:38:01+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1008306",
@@ -24045,8 +24009,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-01T17:34:04+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-13424",
@@ -24326,8 +24290,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-14182",
@@ -24811,8 +24775,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-17T10:20:36+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-13686",
@@ -25179,8 +25143,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-05T01:58:09+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-14123",
@@ -26156,7 +26120,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2027-01-01T17:41:33+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-14023",
@@ -26331,8 +26295,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-16T17:34:10+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-13180",
@@ -26427,8 +26391,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-06T21:22:51+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-13860",
@@ -26702,7 +26666,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-30T22:11:50+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13297",
@@ -26829,7 +26793,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-10T01:52:30+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-14024",
@@ -27151,7 +27115,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-06T21:22:51+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13870",
@@ -27239,7 +27203,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-05T00:56:33+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13293",
@@ -27821,8 +27785,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-06T00:25:48+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-13300",
@@ -28066,7 +28030,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-28T20:55:53+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-14037",
@@ -28165,8 +28129,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-06T00:25:48+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-14308",
@@ -28290,8 +28254,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2027-01-01T17:41:33+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "bilibili-1008983",
@@ -28337,8 +28301,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-17T18:55:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "bilibili-1008945",
@@ -28387,7 +28351,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-17T10:20:36+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-14286",
@@ -29071,8 +29035,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-10T04:41:00+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "bilibili-1008445",
@@ -29121,7 +29085,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-04T04:43:02+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1009428",
@@ -29161,7 +29125,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-31T20:14:03+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13050",
@@ -29522,7 +29486,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-04T04:43:02+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-14253",
@@ -29610,7 +29574,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-06T00:25:48+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13883",
@@ -29743,8 +29707,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-12T08:36:47+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "bilibili-1007991",
@@ -29793,7 +29757,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-20T17:57:56+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-14191",
@@ -30388,7 +30352,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-04T04:43:02+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-14188",
@@ -30515,7 +30479,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-14T05:58:55+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13695",
@@ -30906,7 +30870,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2027-01-01T17:41:33+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-14187",
@@ -31774,7 +31738,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-01T17:34:04+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-5778",
@@ -32009,7 +31973,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-31T20:14:03+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-14184",
@@ -32370,7 +32334,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-11T09:29:35+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-14192",
@@ -32887,7 +32851,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-05T00:56:33+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13707",
@@ -33248,7 +33212,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-04T05:44:18+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-14205",
@@ -33327,7 +33291,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-31T20:14:03+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13710",
@@ -34308,8 +34272,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-13306",
@@ -34408,8 +34372,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-04T05:44:18+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-13441",
@@ -34497,7 +34461,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-28T10:39:07+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13904",
@@ -34645,8 +34609,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-05T07:37:21+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-14268",
@@ -35085,7 +35049,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-08T12:59:23+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13573",
@@ -35448,8 +35412,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-31T20:14:03+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-14178",
@@ -35879,7 +35843,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2027-01-01T17:41:33+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-14070",
@@ -36468,8 +36432,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-21T02:34:58+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "bilibili-1008515",
@@ -36518,7 +36482,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-04T04:43:02+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1007608",
@@ -36578,8 +36542,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-10T04:41:00+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-14064",
@@ -37069,8 +37033,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-28T20:55:53+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-12927",
@@ -37706,8 +37670,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-31T07:34:57+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-13914",
@@ -37990,7 +37954,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-05T00:56:33+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13308",
@@ -38894,8 +38858,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-13T07:38:18+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-14174",
@@ -39100,7 +39064,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-25T19:12:57+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13924",
@@ -39500,7 +39464,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-10T20:34:12+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "bilibili-1009467",
@@ -39540,7 +39504,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2027-01-01T17:41:33+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-10016",
@@ -39862,7 +39826,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-13T07:38:18+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-10608",
@@ -40278,8 +40242,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-11T09:29:35+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-13728",
@@ -40431,8 +40395,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-07T11:24:20+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-13729",
@@ -40575,8 +40539,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-05T00:56:33+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-14080",
@@ -40958,8 +40922,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-25T19:12:57+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-14248",
@@ -41320,7 +41284,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-26T21:50:38+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13190",
@@ -41408,7 +41372,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-12T08:36:47+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13584",
@@ -42657,7 +42621,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-28T10:39:07+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13585",
@@ -42873,8 +42837,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-16T17:19:50+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "bilibili-1008485",
@@ -42949,8 +42913,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-04T04:43:02+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-14113",
@@ -43146,7 +43110,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-30T22:11:50+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13935",
@@ -43312,7 +43276,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-07T23:09:07+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-14218",
@@ -43748,8 +43712,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-14093",
@@ -43999,8 +43963,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-11-25T19:12:57+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-14091",
@@ -44664,7 +44628,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-31T20:14:03+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-14095",
@@ -45436,8 +45400,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-05T00:56:33+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "yunmanzhan-13321",
@@ -45727,8 +45691,8 @@
       },
       "verificationLevel": "guest-verified",
       "firstSeenAt": "2026-12-07T23:09:07+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00",
-      "guestUpdatedAt": "2027-01-01"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00",
+      "guestUpdatedAt": "2027-01-02"
     },
     {
       "id": "bilibili-1008129",
@@ -45777,7 +45741,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-24T12:58:25+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-14300",
@@ -45982,7 +45946,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-11-28T10:39:07+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13764",
@@ -46139,7 +46103,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2026-12-31T20:14:03+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-13136",
@@ -46803,7 +46767,7 @@
       },
       "verificationLevel": "ticket-verified",
       "firstSeenAt": "2027-01-01T03:49:31+08:00",
-      "lastSeenAt": "2027-01-01T17:41:33+08:00"
+      "lastSeenAt": "2027-01-02T02:09:44+08:00"
     },
     {
       "id": "yunmanzhan-14220",
@@ -46927,8 +46891,8 @@
     {
       "sourceId": "bilibili-membership",
       "status": "partial",
-      "checkedAt": "2027-01-01T17:41:33+08:00",
-      "itemCount": 27,
+      "checkedAt": "2027-01-02T02:09:44+08:00",
+      "itemCount": 26,
       "detailChecks": 224,
       "detailFailures": 1,
       "note": "列表正常，但部分详情页暂时不可用；相关活动保留上一版嘉宾。"
@@ -46936,8 +46900,8 @@
     {
       "sourceId": "yunmanzhan",
       "status": "healthy",
-      "checkedAt": "2027-01-01T17:41:33+08:00",
-      "itemCount": 193,
+      "checkedAt": "2027-01-02T02:09:44+08:00",
+      "itemCount": 192,
       "pagesChecked": 4,
       "coverageMode": "quick",
       "note": "本轮为高频轻量扫描；完整覆盖由每日任务补齐，不会因未出现在本轮而删除活动。"
@@ -46945,19 +46909,31 @@
     {
       "sourceId": "damai",
       "status": "manual-review",
-      "checkedAt": "2027-01-01T17:41:33+08:00",
+      "checkedAt": "2027-01-02T02:09:44+08:00",
       "itemCount": 0,
       "note": "公开搜索页动态化且无稳定匿名接口；仅作为大型活动票务复核源，不自动推断嘉宾。"
     },
     {
       "sourceId": "organizer",
       "status": "manual-review",
-      "checkedAt": "2027-01-01T17:41:33+08:00",
+      "checkedAt": "2027-01-02T02:09:44+08:00",
       "itemCount": 0,
       "note": "逐日出席、签售和临时变更仍以主办方官宣人工复核。"
     }
   ],
   "changes": [
+    {
+      "id": "c9ae3a77f0c8",
+      "type": "guest_added",
+      "eventId": "bilibili-1007453",
+      "eventName": "ICOMEACG二次元跨年盛典",
+      "at": "2027-01-02T02:09:44+08:00",
+      "summary": "新增嘉宾：慕徵冬泡水大蟑螂",
+      "sourceIds": [
+        "bilibili-membership",
+        "yunmanzhan"
+      ]
+    },
     {
       "id": "296c8d2357d7",
       "type": "event_added",
@@ -48266,24 +48242,13 @@
       "sourceIds": [
         "yunmanzhan"
       ]
-    },
-    {
-      "id": "e6f034668985",
-      "type": "event_added",
-      "eventId": "yunmanzhan-14255",
-      "eventName": "start over 动漫展",
-      "at": "2027-01-01T09:38:55+08:00",
-      "summary": "新增收录：天津 · start over 动漫展",
-      "sourceIds": [
-        "yunmanzhan"
-      ]
     }
   ],
   "stats": {
-    "eventCount": 1077,
+    "eventCount": 1076,
     "guestVerifiedEvents": 104,
-    "guestCount": 518,
+    "guestCount": 519,
     "discoveryOnlyEvents": 853,
-    "generatedAt": "2027-01-01T17:41:33+08:00"
+    "generatedAt": "2027-01-02T02:09:44+08:00"
   }
 }
